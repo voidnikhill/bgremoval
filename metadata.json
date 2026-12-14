@@ -1,0 +1,6 @@
+{
+  "name": "Cutline — AI Background Remover Studio",
+  "description": "Full-stack AI background removal studio with guided alpha matting, live edge refinement brushes, studio backdrop compositing, batch processing, and REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
